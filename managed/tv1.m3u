@@ -3,6 +3,7 @@
 # Проверка ПК завершена 11.11.2026 13:52:35 (Оренбург). Предварительная сборка после просмотра кадров; длительная стабильность по новым критериям не подтверждена.
 # Дополнение 04.12.2026 по восьми проверкам slawa1 и видеозаписям sv-av-0001–0010.
 # Состав обновлён 04.12.2026. Отобраны версии каналов, рассчитанные на зрителей в России.
+# Архивы sv-playlist-av-01–09. Окна записи 03.12.2026, оценка воспроизведения 04.12.2026.
 #EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Домашний" group-title="Федеральные" tvg-logo="https://i.imgur.com/XVRwgom.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" http-referrer="https://televizor24tochka.ru/",Домашний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
@@ -13,22 +14,22 @@ http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ" group-title="Федеральные" tvg-logo="https://i.imgur.com/9r1BKzK.png",НТВ
 https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
-#EXTINF:-1 tvg-id="OTR.ru" tvg-name="ОТР" group-title="Федеральные" tvg-logo="https://i.imgur.com/VaWlnjZ.png" http-user-agent="ExoPlayer2/2.37",ОТР
-#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
-http://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+#EXTINF:-1 tvg-id="OTR.ru" tvg-name="ОТР" group-title="Федеральные" tvg-logo="https://i.imgur.com/VaWlnjZ.png" http-user-agent="Mozilla/5.0 (Linux; Android 12; WinkTV 1.88.1; ru-RU) Gecko/20100101 Firefox/117.0",ОТР
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 12; WinkTV 1.88.1; ru-RU) Gecko/20100101 Firefox/117.0
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Первый канал" group-title="Федеральные" tvg-logo="https://i.imgur.com/RUSX0rX.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" http-referrer="https://televizor24tochka.ru/",Первый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/4.m3u8
-#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Пятница!" group-title="Федеральные" tvg-logo="https://i.imgur.com/UfmlXxe.png",Пятница!
-http://31.148.5.241/kanal_16/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Пятница!" group-title="Федеральные" tvg-logo="https://i.imgur.com/UfmlXxe.png" http-user-agent="Cheburashka",Пятница!
+#EXTVLCOPT:http-user-agent=Cheburashka
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 #EXTINF:-1 tvg-id="Channel5.ru" tvg-name="Пятый канал" group-title="Федеральные" tvg-logo="https://i.imgur.com/KPXMa3U.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" http-referrer="https://televizor24tochka.ru/",Пятый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/8.m3u8
-#EXTINF:-1 tvg-id="RENTV.ru" tvg-name="РЕН ТВ" group-title="Федеральные" tvg-logo="https://i.imgur.com/0Tu5lte.png" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",РЕН ТВ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-name="РЕН ТВ" group-title="Федеральные" tvg-logo="https://i.imgur.com/0Tu5lte.png",РЕН ТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Россия 1" group-title="Федеральные" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/rossiya-1-hd.png",Россия 1
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1.m3u8
 #EXTINF:-1 tvg-id="STS.ru" tvg-name="СТС" group-title="Федеральные" tvg-logo="https://i.imgur.com/ilUzAeb.png",СТС
@@ -41,6 +42,8 @@ http://31.148.5.241/kanal_15/index.m3u8
 http://185.46.16.239:8000/TNT
 #EXTINF:-1 tvg-id="360.ru" tvg-name="360°" group-title="Новости" tvg-logo="https://i.imgur.com/VTJqdoX.png",360°
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 tvg-id="360News.ru" tvg-name="360° Новости" group-title="Новости" tvg-logo="https://i.imgur.com/YXDeX8q.png",360° Новости
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m3u8
 #EXTINF:-1 tvg-id="CGTNRussian.cn" tvg-name="CGTN Pусский" group-title="Новости" tvg-logo="https://i.imgur.com/nDWkCmL.png",CGTN Pусский
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW на русском" group-title="Новости" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/960px-Deutsche_Welle_symbol_2012.svg.png" http-user-agent="Player (Linux; Android 11)",DW на русском
@@ -86,7 +89,7 @@ https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Россия 24" group-title="Новости" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",Россия 24
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_3.m3u8
 #EXTINF:-1 tvg-id="SolovyovLive.ru" tvg-name="Соловьёв Live" group-title="Новости" tvg-logo="https://images.iptv.rt.ru/images/d7efm08mifeaf9jacb30.png",Соловьёв Live
-https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
+http://dmi3y-tv.online/hls/smotrim/CH_SOLOVIEVLIVE.m3u8
 #EXTINF:-1 tvg-id="sv.tass" tvg-name="ТАСС — видеоэфир" group-title="Новости" http-user-agent="Player (Linux; Android 11)",ТАСС — видеоэфир
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
@@ -181,6 +184,9 @@ https://stream8.cinerama.uz/1051/index.m3u8
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 #EXTINF:-1 tvg-id="NST.ru" tvg-name="НСТ" group-title="Кино и сериалы" tvg-logo="https://i.imgur.com/uv2yxa5.png",НСТ
 http://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="НТВ Сериал" group-title="Кино и сериалы" tvg-logo="https://i.imgur.com/QdVa8tl.png" http-user-agent="Player (Linux; Android 11)",НТВ Сериал
+#EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
+https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="НТВ-Хит" group-title="Кино и сериалы" http-user-agent="TiviMate/2.8.0 (Linux; Android 11)",НТВ-Хит
 #EXTVLCOPT:http-user-agent=TiviMate/2.8.0 (Linux; Android 11)
 http://cdn.ntv.ru/th_hit/playlist.m3u8
@@ -219,7 +225,7 @@ http://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
 #EXTVLCOPT:http-user-agent={"platform":"android","app":"limehd.ru.ctvshka","version_name":"4.4.4","version_code":"409","sdk":"34","name":"Xiaomi+13+Ultra","device_id":"a7f8e9d1c2b3a4f5","is_huawei":"0"}
 https://mhd116.iptv2022.com/x/ISwJCiLLdEkU8mhRiV7kpA,1794383592/streaming/fenixkino/324/1/index.m3u8
 #EXTINF:-1 tvg-id="Shef.ru" tvg-name="Шеф" group-title="Кино и сериалы" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg",Шеф
-https://cdn-dvr.ntv.ru/Shef/index.m3u8
+https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Развлекательные" tvg-logo="https://i.imgur.com/fhQFLEl.png",2x2
 https://5d881567b7568.streamlock.net/live/Slechtvalk1Buiten.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.ru" tvg-name="8 канал" group-title="Развлекательные" tvg-logo="https://i.imgur.com/nUSx1jF.png",8 канал
@@ -256,9 +262,8 @@ http://dmi3y-tv.online/hls/T2/CH_TNT_4.m3u8
 #EXTINF:-1 tvg-id="Che.ru" tvg-name="Че!" group-title="Развлекательные" tvg-logo="https://i.imgur.com/ZOcDGpB.png" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",Че!
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 tvg-id="U.ru" tvg-name="Ю" group-title="Развлекательные" tvg-logo="https://i.imgur.com/KDZvt0Q.png" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",Ю
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
+#EXTINF:-1 tvg-id="U.ru" tvg-name="Ю" group-title="Развлекательные" tvg-logo="https://i.imgur.com/KDZvt0Q.png",Ю
+https://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
 #EXTINF:-1 tvg-id="Ani.ru" tvg-name="Ani" group-title="Детские" tvg-logo="https://i.imgur.com/i2AP0hp.png",Ani
 http://31.210.208.171:8080/ani/index.m3u8?token=+W2MSER
 #EXTINF:-1 tvg-id="BabyTime.ru" tvg-name="Baby Time" group-title="Детские" tvg-logo="https://i.imgur.com/lW3WIBD.png",Baby Time
@@ -410,7 +415,7 @@ https://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="vijuExplore.ru" tvg-name="viju Explore" group-title="Познавательные" tvg-logo="https://i.imgur.com/EGIpLPu.png",viju Explore
 http://dmi3y-tv.online/hls/CH_VIASAT_EXPLOREHD.m3u8
 #EXTINF:-1 tvg-id="vijuHistory.ru" tvg-name="viju History" group-title="Познавательные" tvg-logo="https://i.imgur.com/FqWkeXb.png",viju History
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 tvg-id="Arsenal.ru" tvg-name="Арсенал" group-title="Познавательные" tvg-logo="https://i.imgur.com/DBpVeb0.png",Арсенал
 https://stream8.cinerama.uz/1414/index.m3u8
 #EXTINF:-1 tvg-id="Vkus.ru" tvg-name="Вкус" group-title="Познавательные" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png",Вкус
@@ -431,7 +436,7 @@ https://flussonic.mkpnet.ru/tv-55c94e838b306657/tracks-v1a1/mono.ts.m3u8
 #EXTVLCOPT:http-user-agent={"platform":"android","app":"limehd.ru.ctvshka","version_name":"4.4.4","version_code":"409","sdk":"34","name":"Xiaomi+13+Ultra","device_id":"a7f8e9d1c2b3a4f5","is_huawei":"0"}
 https://mhd116.iptv2022.com/x/p5KPWs65_vdrTaLRYYEOTg,1794383592/streaming/we_tv/324/1/index.m3u8
 #EXTINF:-1 tvg-id="Nauka.ru" tvg-name="Наука" group-title="Познавательные" tvg-logo="https://i.imgur.com/ZZxzueO.png",Наука
-https://stream8.cinerama.uz/1248/index.m3u8
+https://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="NTVLaw.ru" tvg-name="НТВ Право" group-title="Познавательные" tvg-logo="https://i.imgur.com/3ChnWGg.png",НТВ Право
 http://195.64.140.147:10181/181
 #EXTINF:-1 tvg-id="NTVSledstviyeveli.ru" tvg-name="НТВ Следствие вели" group-title="Познавательные" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png",НТВ Следствие вели
@@ -441,6 +446,8 @@ https://mhd116.iptv2022.com/x/US8pWeRbJRx9JozQBB94XQ,1794383592/streaming/sledst
 http://31.210.208.171:8080/oruzhie/index.m3u8?token=+W2MSER
 #EXTINF:-1 tvg-id="PervyyKosmicheskiy.ru" tvg-name="Первый Космический" group-title="Познавательные",Первый Космический
 https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="sv.max.b26853b38a29" tvg-name="Полёт ТВ" group-title="Познавательные",Полёт ТВ
+http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-name="Просвещение" group-title="Познавательные" tvg-logo="https://i.imgur.com/uppFhhq.png",Просвещение
 https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Fakty.ru" tvg-name="Смотрим 100% Факты" group-title="Познавательные" tvg-logo="https://i.imgur.com/dB3cJzO.png",Смотрим 100% Факты
@@ -463,6 +470,8 @@ http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 tvg-id="Zoopark.ru" tvg-name="Zooпарк" group-title="Природа и животные" tvg-logo="https://i.imgur.com/IO5jegK.png",Zooпарк
 https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="sv.max.c713ded276e4" tvg-name="Аква ТВ" group-title="Природа и животные",Аква ТВ
+http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 tvg-id="Vmirezhivotnykh.ru" tvg-name="В мире животных" group-title="Природа и животные" tvg-logo="https://i.imgur.com/6uotdVQ.png",В мире животных
 https://stream8.cinerama.uz/1404/index.m3u8
 #EXTINF:-1 tvg-id="DomashnieZhivotnye.ru" tvg-name="Домашние животные" group-title="Природа и животные" tvg-logo="https://i.imgur.com/ISJzQGP.png",Домашние животные
@@ -520,6 +529,8 @@ https://stream8.cinerama.uz/1036/index.m3u8
 https://stream8.cinerama.uz/1430/index.m3u8
 #EXTINF:-1 tvg-id="Drive.ru" tvg-name="Драйв" group-title="Авто и техника" tvg-logo="https://i.imgur.com/FnuwfSC.png",Драйв
 https://stream8.cinerama.uz/1421/index.m3u8
+#EXTINF:-1 tvg-id="sv.max.63e88a86e957" tvg-name="Мото Драйв" group-title="Авто и техника",Мото Драйв
+http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-id="RZDTV.ru" tvg-name="РЖД ТВ" group-title="Авто и техника" tvg-logo="https://i.imgur.com/lf1r9L6.png",РЖД ТВ
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="T24.ru" tvg-name="Т24" group-title="Авто и техника" tvg-logo="https://i.imgur.com/1W6R14o.png",Т24
@@ -542,6 +553,9 @@ https://stream8.cinerama.uz/1405/index.m3u8
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Mama.ru" tvg-name="Мама" group-title="Здоровье и образ жизни" tvg-logo="https://i.imgur.com/kmMIjjf.png",Мама
 https://stream8.cinerama.uz/1244/index.m3u8
+#EXTINF:-1 tvg-id="NTVStilzhizn.ru" tvg-name="НТВ Стиль жизни" group-title="Здоровье и образ жизни" http-user-agent="Player (Linux; Android 11)",НТВ Стиль жизни
+#EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
+http://cdn2.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 tvg-id="OtkritiymirZdorove.ru" tvg-name="Открытый мир. Здоровье" group-title="Здоровье и образ жизни" tvg-logo="https://i.imgur.com/7orZOJA.png",Открытый мир. Здоровье
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="Psikhologiya.ru" tvg-name="Психология" group-title="Здоровье и образ жизни",Психология
@@ -552,6 +566,8 @@ http://194.143.148.28/Mir24/index.m3u8
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 tvg-id="VostokTV.ru" tvg-name="Восток ТВ" group-title="Культура",Восток ТВ
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 tvg-id="sv.max.5b79c449f5d3" tvg-name="Культ Медиа — Астрахань" group-title="Культура",Культ Медиа — Астрахань
+https://streaming.astrakhan.ru/telplushd/index.m3u8
 #EXTINF:-1 tvg-id="Ministerstvoidey.ru" tvg-name="Министерство идей" group-title="Культура" tvg-logo="https://minidey.ru/media/images/minidey_banner.png",Министерство идей
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1 tvg-id="Nostalgia.ru" tvg-name="Ностальгия" group-title="Культура" tvg-logo="https://i.imgur.com/YBdBc0J.png",Ностальгия
@@ -563,16 +579,29 @@ https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Channel10.ru" tvg-name="10 канал" group-title="Региональные" tvg-logo="https://i.imgur.com/k8JjFDw.png" http-user-agent="(_._)",10 канал
 #EXTVLCOPT:http-user-agent=(_._)
 http://kuzbass1.ru:8082/10kanal/10kanal_720/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.868ac62f4797" tvg-name="10 канал — Саранск" group-title="Региональные" http-user-agent="HlsWinkPlayer",10 канал — Саранск
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R02_10CHENAL/variant.m3u8
 #EXTINF:-1 tvg-id="Channel12.ru" tvg-name="12 канал — Омск" group-title="Региональные" tvg-logo="https://i.imgur.com/OA9hm6e.png",12 канал — Омск
 http://12channel.bonus-tv.ru/cdn/12channel/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="25region.ru" tvg-name="25 регион — Приморье" group-title="Региональные" http-user-agent="HlsWinkPlayer",25 регион — Приморье
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://s91030.cdn.ngenix.net/hls/CH_R25_25REGION/variant.m3u8
 #EXTINF:-1 tvg-id="sv.channel31-chelyabinsk" tvg-name="31 канал — Челябинск" group-title="Региональные" tvg-logo="https://iptvx.one/picons/31-kanal-chelyabinsk.png",31 канал — Челябинск
 http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.4f35f496dff5" tvg-name="41 канал — Воронеж" group-title="Региональные" http-user-agent="WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36",41 канал — Воронеж
+#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
 #EXTINF:-1 tvg-id="41region.ru" tvg-name="41 регион" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",41 регион
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s14131.cdn.ngenix.net/hls/CH_R02_OTT_DV_KAM_41REG_OTT/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.b0bab7741db1" tvg-name="6ТВ — Хабаровск" group-title="Региональные",6ТВ — Хабаровск
+http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_6TV/variant.m3u8
 #EXTINF:-1 tvg-id="78.ru" tvg-name="78 канал" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",78 канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.ec16d29c9b41" tvg-name="7 канал — Красноярск" group-title="Региональные",7 канал — Красноярск
+http://dmi3y-tv.online/hls/zabava/region/KRSK/CH_7CHANNELHD.m3u8
 #EXTINF:-1 tvg-id="sv.8-kanal-vladivostok" tvg-name="8 канал — Владивосток" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",8 канал — Владивосток
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
@@ -588,28 +617,53 @@ https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 #EXTINF:-1 tvg-id="sv.regional.6d960a562b98" tvg-name="GLN News (Геленджик)" group-title="Региональные" http-user-agent="HlsWinkPlayer",GLN News (Геленджик)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_GELENDZHIK/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.2f8fb85968eb" tvg-name="NEXT-TV — Нефтекамск" group-title="Региональные",NEXT-TV — Нефтекамск
+https://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
 #EXTINF:-1 tvg-id="SochiLive.ru" tvg-name="Sochi Live" group-title="Региональные" tvg-logo="https://www.cableman.ru/sites/default/files/sochi_live.png",Sochi Live
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGuberniya.ru" tvg-name="TV Губерния" group-title="Региональные",TV Губерния
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_TVGUBERNIYA/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.50858d29ebf9" tvg-name="TVоя Тюмень" group-title="Региональные" http-user-agent="SmartTV",TVоя Тюмень
+#EXTVLCOPT:http-user-agent=SmartTV
+http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8
 #EXTINF:-1 tvg-id="sv.abakan24" tvg-name="Абакан 24" group-title="Региональные" tvg-logo="https://iptvx.one/picons/abakan24.png",Абакан 24
 #EXTVLCOPT:http-user-agent={"platform":"android","app":"limehd.ru.ctvshka","version_name":"4.4.4","version_code":"409","sdk":"34","name":"Xiaomi+13+Ultra","device_id":"a7f8e9d1c2b3a4f5","is_huawei":"0"}
 https://mhd116.iptv2022.com/x/QPFt6lHagJtUI4lJwaTZNQ,1794383592/streaming/abakan24/324/1/index.m3u8
 #EXTINF:-1 tvg-id="AISTTV.ru" tvg-name="АИСТ ТВ" group-title="Региональные" tvg-logo="https://i.imgur.com/bcw0s4V.png",АИСТ ТВ
 http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_AIST/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.365389486730" tvg-name="Актис — Ангарск" group-title="Региональные" http-user-agent="WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36",Актис — Ангарск
+#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_AKTIS/variant.m3u8
 #EXTINF:-1 tvg-id="Almaznyykray.ru" tvg-name="Алмазный край" group-title="Региональные",Алмазный край
 https://stream.almaz-media.tv:8080/hls/720.m3u8
 #EXTINF:-1 tvg-id="AmurskoyeOblastnoyeTV.ru" tvg-name="Амурское областное телевидение" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",Амурское областное телевидение
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s84942.cdn.ngenix.net/hls/CH_R28_OTT_DV_BLAG_AOT/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.639991a9e58b" tvg-name="Анжерское телевидение" group-title="Региональные",Анжерское телевидение
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_ANGERSKTV/variant.m3u8
+#EXTINF:-1 tvg-id="ArigUs.ru" tvg-name="Ариг Ус — Бурятия" group-title="Региональные",Ариг Ус — Бурятия
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ARIGUS/variant.m3u8
 #EXTINF:-1 tvg-id="Aris24.ru" tvg-name="Арис 24" group-title="Региональные" tvg-logo="https://i.imgur.com/CTFVEAb.png",Арис 24
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-id="Arktika24.ru" tvg-name="Арктика 24" group-title="Региональные" tvg-logo="https://i.imgur.com/kmbdyr6.png",Арктика 24
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/track_105_12b117d7/chunklist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.c09f59974440" tvg-name="Арктик-ТВ — Мурманск" group-title="Региональные" http-user-agent="HlsWinkPlayer",Арктик-ТВ — Мурманск
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
 #EXTINF:-1 tvg-id="Arkhyz24.ru" tvg-name="Архыз 24" group-title="Региональные" tvg-logo="https://i.imgur.com/blAtdkJ.png",Архыз 24
 https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8
+#EXTINF:-1 tvg-id="sv.regional.b898612aee70" tvg-name="АСТВ — Сахалин" group-title="Региональные" http-user-agent="HlsWinkPlayer",АСТВ — Сахалин
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://s14553.cdn.ngenix.net/hls/CH_R65_ACTV/variant.m3u8
 #EXTINF:-1 tvg-id="Astrahan24.ru" tvg-name="Астрахань 24" group-title="Региональные" tvg-logo="https://i.imgur.com/9WcnjQN.png",Астрахань 24
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.6dd8b62d2894" tvg-name="АТВ — Ачинск" group-title="Региональные",АТВ — Ачинск
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_ACHINSKOETV/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.b09de98a92b2" tvg-name="АТВ — Ставрополь" group-title="Региональные",АТВ — Ставрополь
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_ATV/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.599e9ffbcdf8" tvg-name="АТВ — Улан-Удэ" group-title="Региональные" http-user-agent="HlsWinkPlayer",АТВ — Улан-Удэ
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ATVMEDIA/variant.m3u8
 #EXTINF:-1 tvg-id="sv.bars-ivanovo" tvg-name="Барс — Иваново" group-title="Региональные" tvg-logo="https://iptvx.one/picons/bars.png" http-user-agent="ExoPlayer2/2.37",Барс — Иваново
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_IVAN_BARS/variant.m3u8
@@ -617,24 +671,49 @@ https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_IVAN_BARS/variant.m3u
 https://s1.gtrkrb.ru/540/b24-540.m3u8
 #EXTINF:-1 tvg-id="Belgorod24.ru" tvg-name="Белгород 24" group-title="Региональные" tvg-logo="https://i.imgur.com/EEirvyx.png",Белгород 24
 http://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_BELGOROD24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.312ef7fc2b31" tvg-name="Белорецкая телекомпания" group-title="Региональные" http-user-agent="HlsWinkPlayer",Белорецкая телекомпания
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://s45177.cdn.ngenix.net/hls/CH_R01_BELORETSK/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.730712bcc6ed" tvg-name="Брянск 24" group-title="Региональные",Брянск 24
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_BRYANSK24/variant.m3u8
 #EXTINF:-1 tvg-id="sv.bryansk-guberniya" tvg-name="Брянская губерния" group-title="Региональные" tvg-logo="https://iptvx.one/picons/brianskaya-gubernia.png",Брянская губерния
 https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
 #EXTINF:-1 tvg-id="BST.ru" tvg-name="БСТ" group-title="Региональные" tvg-logo="https://i.imgur.com/IDotHmQ.png",БСТ
 http://bsttv.bonus-tv.ru/cdn/bst/playlist_sdhigh.m3u8
 #EXTINF:-1 tvg-id="sv.bst-bratsk" tvg-name="БСТ — Братск" group-title="Региональные" tvg-logo="https://iptvx.one/picons/bst-bratsk.png",БСТ — Братск
 http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
+#EXTINF:-1 tvg-id="sv.variant-vladimir" tvg-name="Вариант — Владимир" group-title="Региональные" http-user-agent="SmartTV",Вариант — Владимир
+#EXTVLCOPT:http-user-agent=SmartTV
+http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_VARIANT_V/variant.m3u8
+#EXTINF:-1 tvg-id="sv.vektor24" tvg-name="Вектор 24 — Губкинский" group-title="Региональные",Вектор 24 — Губкинский
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VEKTOR/variant.m3u8
 #EXTINF:-1 tvg-id="Vetta24.ru" tvg-name="Ветта 24" group-title="Региональные" tvg-logo="https://i.imgur.com/zKH1b5k.png",Ветта 24
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1 tvg-id="Volga.ru" tvg-name="Волга" group-title="Региональные" tvg-logo="https://i.imgur.com/xHs1pr1.png",Волга
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.ac457791a973" tvg-name="Волга 24 — Нижний Новгород" group-title="Региональные",Волга 24 — Нижний Новгород
+http://live-nntv2.cdnvideo.ru/nntv2/vremyan/playlist.m3u8
 #EXTINF:-1 tvg-id="Volgograd1.ru" tvg-name="Волгоград 1" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",Волгоград 1
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
 #EXTINF:-1 tvg-id="Volgograd24.ru" tvg-name="Волгоград 24" group-title="Региональные" tvg-logo="https://i.imgur.com/gFMnaU5.png" http-user-agent="ExoPlayer2/2.37",Волгоград 24
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.5f39ecb06820" tvg-name="Волгодонский вестник" group-title="Региональные",Волгодонский вестник
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R06_VOLGVEST/variant.m3u8
+#EXTINF:-1 tvg-id="sv.max.9d34342970c1" tvg-name="Волжский плюс" group-title="Региональные",Волжский плюс
+http://flussonic.powernet.com.ru:8080/volplus/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Vostok24.ru" tvg-name="Восток 24" group-title="Региональные" tvg-logo="https://i.imgur.com/YEXDsMn.png",Восток 24
 http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.bd35bfd784a0" tvg-name="ВОТ ТВ — Липецк" group-title="Региональные",ВОТ ТВ — Липецк
+http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.c4b638a4e032" tvg-name="Выборг ТВ" group-title="Региональные" http-user-agent="HlsWinkPlayer",Выборг ТВ
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_VMK/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.439171fcfa1c" tvg-name="Город 24 — Благовещенск" group-title="Региональные",Город 24 — Благовещенск
+http://s84942.cdn.ngenix.net/hls/CH_R28_OTT_DV_BLAG_GOROD24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.010a13abb524" tvg-name="Город — Рязань" group-title="Региональные",Город — Рязань
+http://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
 #EXTINF:-1 tvg-id="Gorodskoytelekanal.ru" tvg-name="Городской телеканал — Ярославль" group-title="Региональные" tvg-logo="https://i.imgur.com/zMNJfoV.png",Городской телеканал — Ярославль
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
 #EXTINF:-1 tvg-id="Groznyj.ru" tvg-name="Грозный" group-title="Региональные" tvg-logo="https://i.imgur.com/yrN0Vl6.png",Грозный
@@ -643,6 +722,8 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1
 http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_VLAD_GUBERNIA33/variant.m3u8
 #EXTINF:-1 tvg-id="GuberniaSamara.ru" tvg-name="Губерния — Самара" group-title="Региональные" tvg-logo="https://i.imgur.com/IlL57Rm.png",Губерния — Самара
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="GuberniaKhabarovsk.ru" tvg-name="Губерния — Хабаровск" group-title="Региональные",Губерния — Хабаровск
+https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
 #EXTINF:-1 tvg-id="Dagestan.ru" tvg-name="Дагестан" group-title="Региональные" tvg-logo="https://i.imgur.com/jumkRvc.png",Дагестан
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 #EXTINF:-1 tvg-id="sv.devyatka-kirov" tvg-name="Девятка — Киров" group-title="Региональные" tvg-logo="https://iptvx.one/picons/deviatka.png",Девятка — Киров
@@ -659,22 +740,40 @@ https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
 http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Zapad24.ru" tvg-name="Запад 24" group-title="Региональные" tvg-logo="https://i.imgur.com/HerCP0u.png",Запад 24
 https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/track_105_6ee52196/chunklist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.7193b486abac" tvg-name="Златоустовское телевидение" group-title="Региональные",Златоустовское телевидение
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ZLATTV/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.1562487d1e65" tvg-name="Ивановское общественное телевидение" group-title="Региональные",Ивановское общественное телевидение
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_IVAN_IOT/variant.m3u8
 #EXTINF:-1 tvg-id="sv.izvestiya-prioskolya" tvg-name="Известия Приосколья" group-title="Региональные",Известия Приосколья
 https://tvbelgorod.ru:90/izvestiya/index.m3u8
 #EXTINF:-1 tvg-id="Ingushetia.ru" tvg-name="Ингушетия" group-title="Региональные" tvg-logo="https://i.imgur.com/Fw2Hkk4.png",Ингушетия
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.c35516dfcd75" tvg-name="Инсит-ТВ — Копейск" group-title="Региональные" http-user-agent="HlsWinkPlayer",Инсит-ТВ — Копейск
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_INSITTV_KOPSK/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.3b3fa8c4a89d" tvg-name="Инфо 24 — Шадринск" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",Инфо 24 — Шадринск
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SHINFO_URAL_KRG/variant.m3u8
 #EXTINF:-1 tvg-id="Istoki.ru" tvg-name="Истоки" group-title="Региональные" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png",Истоки
 https://istoki.tv/live/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kavkaz24.ru" tvg-name="Кавказ 24" group-title="Региональные" tvg-logo="https://i.imgur.com/DyJw1Pi.png",Кавказ 24
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/track_102_93b61749/chunklist.m3u8
 #EXTINF:-1 tvg-id="sv.kamchatka1" tvg-name="Камчатка 1" group-title="Региональные" tvg-logo="https://iptvx.one/picons/kamcha-1.png",Камчатка 1
 http://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_KAMCHATKA/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.f787d676b409" tvg-name="Канал 12 — Череповец" group-title="Региональные" http-user-agent="WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36",Канал 12 — Череповец
+#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
 #EXTINF:-1 tvg-id="sv.kaskad24" tvg-name="Каскад 24" group-title="Региональные" tvg-logo="https://iptvx.one/picons/kaskad24.png",Каскад 24
 http://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KASKAD/variant.m3u8
 #EXTINF:-1 tvg-id="Katun24.ru" tvg-name="Катунь 24" group-title="Региональные",Катунь 24
 http://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_KATUN24/variant.m3u8
 #EXTINF:-1 tvg-id="Kvarc.ru" tvg-name="Кварц" group-title="Региональные",Кварц
 http://109.94.1.3:8080/25/index.m3u8
+#EXTINF:-1 tvg-id="sv.regional.931454ee04d0" tvg-name="Киселёвск ТВ" group-title="Региональные" http-user-agent="HlsWinkPlayer",Киселёвск ТВ
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R03_KISEL_TV/variant.m3u8
+#EXTINF:-1 tvg-id="KolymaPlus.ru" tvg-name="Колыма Плюс — Магадан" group-title="Региональные" tvg-logo="https://mbmh5s36ok.a.trbcdn.net/572aecd6-static/channel/13448/logo_256_1660805287.png",Колыма Плюс — Магадан
+https://tw2ywfm7jbp.a.trbcdn.net/livemaster/7phjk_live-papd7z4v92.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KRTV.ru" tvg-name="КРТВ" group-title="Региональные",КРТВ
 http://live-krtv.cdnvideo.ru/krtv/krtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="Крым 24" group-title="Региональные" tvg-logo="https://i.imgur.com/k4C0uvp.png",Крым 24
@@ -686,6 +785,9 @@ http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 tvg-id="Kuzbass1.ru" tvg-name="Кузбасс 1" group-title="Региональные" tvg-logo="http://fe-sib.svc.iptv.rt.ru/images/broadcastChannel1578629022322.png" http-user-agent="ExoPlayer2/2.37",Кузбасс 1
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KEM_GTRK/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.583219564f04" tvg-name="Ленинск ТВ — Ленинск-Кузнецкий" group-title="Региональные" http-user-agent="HlsWinkPlayer",Ленинск ТВ — Ленинск-Кузнецкий
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_PPRODVIJENIE_KEMR/variant.m3u8
 #EXTINF:-1 tvg-id="LenTV24.ru" tvg-name="ЛенТВ24" group-title="Региональные" tvg-logo="https://i.imgur.com/d02uxkB.png" http-user-agent="ExoPlayer2/2.37",ЛенТВ24
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
@@ -695,6 +797,8 @@ http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_LIPETSK_LVREM/varia
 #EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Луганск 24" group-title="Региональные" tvg-logo="https://i.imgur.com/AihoVc0.png" http-referrer="https://televizor24tochka.ru/",Луганск 24
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/29-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-id="sv.regional.1d97547b1d8e" tvg-name="Мегаполис — Нижневартовск" group-title="Региональные",Мегаполис — Нижневартовск
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_MEGAPOLIS/variant.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru" tvg-name="Мир Белогорья" group-title="Региональные" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" http-user-agent="ExoPlayer2/2.37",Мир Белогорья
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BELG_MIR_BLG/variant.m3u8
@@ -721,8 +825,16 @@ https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
 http://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
 #EXTINF:-1 tvg-id="NNTV.ru" tvg-name="ННТВ" group-title="Региональные",ННТВ
 http://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NNT.ru" tvg-name="ННТ — Дагестан" group-title="Региональные" http-user-agent="HlsWinkPlayer",ННТ — Дагестан
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_NNT/variant.m3u8
 #EXTINF:-1 tvg-id="NovgorOblTV.ru" tvg-name="Новгородское областное телевидение" group-title="Региональные" tvg-logo="https://i.imgur.com/2JspHVY.png",Новгородское областное телевидение
 http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.da6c0d51be0f" tvg-name="Новое время — Радужный" group-title="Региональные" http-user-agent="Mozilla/5.0 (Linux; Android 12; WinkTV 1.88.1; ru-RU) Gecko/20100101 Firefox/117.0",Новое время — Радужный
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 12; WinkTV 1.88.1; ru-RU) Gecko/20100101 Firefox/117.0
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
+#EXTINF:-1 tvg-id="NovyVek.ru" tvg-name="Новый век — Тамбов" group-title="Региональные",Новый век — Тамбов
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_OTT_CT_TAMB_NOVIY_VEK/variant.m3u8
 #EXTINF:-1 tvg-id="NSK49.ru" tvg-name="НСК 49" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",НСК 49
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_49CHANNEL/variant.m3u8
@@ -735,6 +847,17 @@ http://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_IRBITVEST_EKT/variant.m3u8
 #EXTINF:-1 tvg-id="NTS.ru" tvg-name="НТС — Иркутск" group-title="Региональные" tvg-logo="https://i.imgur.com/skkDR7q.png",НТС — Иркутск
 http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_RENTVIRK/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.4f187b8e25d4" tvg-name="Няганский телеканал" group-title="Региональные" http-user-agent="HlsWinkPlayer",Няганский телеканал
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NYAGANTV/variant.m3u8
+#EXTINF:-1 tvg-id="sv.max.88c67264d401" tvg-name="Обком ТВ — Омск" group-title="Региональные",Обком ТВ — Омск
+https://www.omsk-kprf.ru/hls/stream.m3u8
+#EXTINF:-1 tvg-id="sv.regional.addf9551d52e" tvg-name="Область 45 — Курган" group-title="Региональные" http-user-agent="Mozilla 5.0",Область 45 — Курган
+#EXTVLCOPT:http-user-agent=Mozilla 5.0
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_OBLAST45/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.584e38cc13b0" tvg-name="ОмскТВ" group-title="Региональные" http-user-agent="SmartTV",ОмскТВ
+#EXTVLCOPT:http-user-agent=SmartTV
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
 #EXTINF:-1 tvg-id="sv.ort-orenburg" tvg-name="ОРТ — Оренбург" group-title="Региональные" tvg-logo="https://iptvx.one/picons/ort-planeta-orenburg.png",ОРТ — Оренбург
 http://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R03_ORTPLANET/variant.m3u8
 #EXTINF:-1 tvg-id="OsetiyaIryston.ru" tvg-name="Осетия-Ирыстон" group-title="Региональные" tvg-logo="https://i.imgur.com/N0Zn4zU.png",Осетия-Ирыстон
@@ -751,6 +874,9 @@ https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OTS.ru" tvg-name="ОТС" group-title="Региональные",ОТС
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_OTC_ap1f55f482a2df2bede07c661806c4eb/hls/1024x576@1272/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.7ca673c65a42" tvg-name="Панорама ТВ — Тверь" group-title="Региональные" http-user-agent="HlsWinkPlayer",Панорама ТВ — Тверь
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
 #EXTINF:-1 tvg-id="sv.regional.6e02bacdd5c2" tvg-name="Первый городской — Киров" group-title="Региональные" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0",Первый городской — Киров
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0
 https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R03_PERVYGORODSKOY/variant.m3u8
@@ -762,7 +888,7 @@ http://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
 #EXTVLCOPT:http-user-agent={"platform":"android","app":"limehd.ru.ctvshka","version_name":"4.4.4","version_code":"409","sdk":"34","name":"Xiaomi+13+Ultra","device_id":"a7f8e9d1c2b3a4f5","is_huawei":"0"}
 https://mhd116.iptv2022.com/x/71OxIOqnoeKYTL3QarSU6A,1794383592/streaming/1pskov/324/1/index.m3u8
 #EXTINF:-1 tvg-id="sv.pervyy-rostovskiy" tvg-name="Первый Ростовский" group-title="Региональные" tvg-logo="https://iptvx.one/picons/pervy-rostovsky.png",Первый Ростовский
-https://rost.mediacdn.ru/cdn/rostov1/tracks-v1a1/mono.m3u8
+https://rost.mediacdn.ru/cdn/rostov1/index.m3u8
 #EXTINF:-1 tvg-id="PervyyTulskiy.ru" tvg-name="Первый Тульский" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",Первый Тульский
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_TULA_PERV_TUL/variant.m3u8
@@ -770,10 +896,16 @@ https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_TULA_PERV_TUL/variant
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1 tvg-id="sv.prnk" tvg-name="ПРНК" group-title="Региональные",ПРНК
 http://serv25.vintera.tv:8081/1pnk/prnk/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8xMy8yMDI1IDEyOjQ5OjM0IEFNJmhhc2hfdmFsdWU9SC9uVEJEcTFLeDhaRG83MFVwSVBDQT09JnZhbGlkbWludXRlcz00ODA=
+#EXTINF:-1 tvg-id="sv.regional.9ecc69744048" tvg-name="Про жизнь — Прокопьевск" group-title="Региональные",Про жизнь — Прокопьевск
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_PROJIZN/variant.m3u8
 #EXTINF:-1 tvg-id="RamenskoeTV.ru" tvg-name="Раменское ТВ" group-title="Региональные",Раменское ТВ
 https://e10-ll.facecast.net/rtv/0.m3u8
 #EXTINF:-1 tvg-id="Region29.ru" tvg-name="Регион29" group-title="Региональные",Регион29
 http://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_PRAVDASEVERA/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.ae98bab4fb69" tvg-name="Репортёр 73 — Ульяновск" group-title="Региональные",Репортёр 73 — Ульяновск
+http://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.fb215f5fb12c" tvg-name="РИМ ТВ — Каменск-Уральский" group-title="Региональные",РИМ ТВ — Каменск-Уральский
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RIM_URAL_KURAL/variant.m3u8
 #EXTINF:-1 tvg-id="sv.rifey" tvg-name="Рифей-ТВ" group-title="Региональные" tvg-logo="https://iptvx.one/picons/rifey-tv.png" http-user-agent="ExoPlayer2/2.37",Рифей-ТВ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/variant.m3u8
@@ -781,11 +913,17 @@ https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/varia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)
 #EXTVLCOPT:http-referrer=https://gtrkvainah.ru/
 https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.zrtk" tvg-name="РТК Забайкалье" group-title="Региональные" tvg-logo="https://iptvx.one/picons/zabajkajkalje.png",РТК Забайкалье
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_RTKZAB/variant.m3u8
 #EXTINF:-1 tvg-id="sv.rts-abakan" tvg-name="РТС — Хакасия" group-title="Региональные" tvg-logo="https://iptvx.one/picons/rts-abakan.png",РТС — Хакасия
 http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_ABAKAN_RTS/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.0e6854373a77" tvg-name="Рубцовск ТВ" group-title="Региональные",Рубцовск ТВ
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R02_RUBCOSKTV/variant.m3u8
 #EXTINF:-1 tvg-id="RusskiySever.ru" tvg-name="Русский Север" group-title="Региональные" tvg-logo="https://mbmh5s36ok.a.trbcdn.net/572aecd6-static/channel/10063/logo_256_1660807097.png" http-user-agent="ExoPlayer2/2.37",Русский Север
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 tvg-id="Rus.ru" tvg-name="Русь — Кострома" group-title="Региональные" tvg-logo="https://i.imgur.com/KuL21f9.png",Русь — Кострома
+https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/variant.m3u8
 #EXTINF:-1 tvg-id="sv.rybinsk40" tvg-name="Рыбинск-40" group-title="Региональные" tvg-logo="https://iptvx.one/picons/rybinsk40.png",Рыбинск-40
 http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/variant.m3u8
 #EXTINF:-1 tvg-id="S1.ru" tvg-name="С1" group-title="Региональные" tvg-logo="https://i.imgur.com/chNBF5t.png",С1
@@ -815,16 +953,41 @@ http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Sever.ru" tvg-name="Север" group-title="Региональные" tvg-logo="https://i.imgur.com/sTOQLYl.png",Север
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.7608a56596e8" tvg-name="Сейм — Курск" group-title="Региональные" http-user-agent="SmartTV",Сейм — Курск
+#EXTVLCOPT:http-user-agent=SmartTV
+http://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_SEIM/variant.m3u8
 #EXTINF:-1 tvg-id="Sibir24.ru" tvg-name="Сибирь 24" group-title="Региональные",Сибирь 24
 https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/track_105_2da7a401/chunklist.m3u8
+#EXTINF:-1 tvg-id="Sochi24.ru" tvg-name="Сочи 24" group-title="Региональные" tvg-logo="https://i.imgur.com/iwWxkl6.png",Сочи 24
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
 #EXTINF:-1 tvg-id="Surgut24.ru" tvg-name="Сургут 24" group-title="Региональные" tvg-logo="https://i.imgur.com/OxvqXMt.png",Сургут 24
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SURGUT24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.7747622a89bc" tvg-name="Тагил-ТВ — Нижний Тагил" group-title="Региональные" http-user-agent="Mozilla/5.0 (SmartHub; SMART-TV; U; Linux/SmartTV; Maple2012)",Тагил-ТВ — Нижний Тагил
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SmartHub; SMART-TV; U; Linux/SmartTV; Maple2012)
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TAGILTV_URAL_TAG/variant.m3u8
+#EXTINF:-1 tvg-id="Takt24.ru" tvg-name="Такт 24 — Курск" group-title="Региональные",Такт 24 — Курск
+http://dmi3y-tv.online/hls/zabava/region/KURSK/CH_TAKT24.m3u8
 #EXTINF:-1 tvg-id="Tatarstan24.ru" tvg-name="Татарстан 24" group-title="Региональные",Татарстан 24
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R02_EFIR24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.d1f0c3a576c8" tvg-name="ТВ-7 — Хакасия" group-title="Региональные",ТВ-7 — Хакасия
+https://ctv7.ru/live/1.m3u8
+#EXTINF:-1 tvg-id="sv.regional.7512d47b785c" tvg-name="Тверской проспект — Регион" group-title="Региональные",Тверской проспект — Регион
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.75840b8644cd" tvg-name="ТВ-ИН — Магнитогорск" group-title="Региональные" http-user-agent="HlsWinkPlayer",ТВ-ИН — Магнитогорск
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
 #EXTINF:-1 tvg-id="TVK.ru" tvg-name="ТВК" group-title="Региональные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png",ТВК
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.64b950d69251" tvg-name="ТВС — Саранск" group-title="Региональные" http-user-agent="HlsWinkPlayer",ТВС — Саранск
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R02_TVSARANSK/variant.m3u8
 #EXTINF:-1 tvg-id="TelekanalKrasnodar.ru" tvg-name="Телеканал Краснодар" group-title="Региональные" tvg-logo="https://i.imgur.com/YVtutzp.png",Телеканал Краснодар
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.9616df56211b" tvg-name="Телекон 24 — Нижний Тагил" group-title="Региональные",Телекон 24 — Нижний Тагил
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TELEKON24_URAL_EKT/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.321d75c5cafa" tvg-name="Телемикс — Уссурийск" group-title="Региональные" http-user-agent="HlsWinkPlayer",Телемикс — Уссурийск
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://s91030.cdn.ngenix.net/hls/CH_R25_TMX/variant.m3u8
 #EXTINF:-1 tvg-id="Telplus.ru" tvg-name="Телплюс" group-title="Региональные" tvg-logo="https://i.imgur.com/1zbcZ3p.png" http-user-agent="Player (Linux; Android 11)",Телплюс
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 http://213.108.175.226/telplushd/index.m3u8
@@ -833,7 +996,11 @@ https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
 #EXTINF:-1 tvg-id="TKR.ru" tvg-name="ТКР" group-title="Региональные" tvg-logo="https://i.imgur.com/VqtPB7L.png",ТКР
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TNVTatarstan.ru" tvg-name="ТНВ-Татарстан" group-title="Региональные" tvg-logo="https://i.imgur.com/58u9TQT.png",ТНВ-Татарстан
-https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.9e290d69f5ed" tvg-name="ТНР 24 — Нижневартовский район" group-title="Региональные",ТНР 24 — Нижневартовский район
+http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TNR24/variant.m3u8
+#EXTINF:-1 tvg-id="sv.regional.5ebfea392886" tvg-name="Тобольское время" group-title="Региональные",Тобольское время
+http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TOBOLSKOEVREMYA/variant.m3u8
 #EXTINF:-1 tvg-id="Tolk.ru" tvg-name="Толк" group-title="Региональные" tvg-logo="https://i.imgur.com/l7JZ79P.png",Толк
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Tolyatti24.ru" tvg-name="Тольятти 24" group-title="Региональные",Тольятти 24
@@ -843,6 +1010,8 @@ http://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_TOMSK_TOMSKVREMIA/v
 #EXTINF:-1 tvg-id="555.ru" tvg-name="ТРК 555" group-title="Региональные" tvg-logo="https://i.imgur.com/JQZkxeA.png" http-user-agent="Player (Linux; Android 11)",ТРК 555
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 http://trk555.tv:8888/live
+#EXTINF:-1 tvg-id="sv.regional.c3ef07f8e279" tvg-name="Тува 24" group-title="Региональные",Тува 24
+http://vod.tuva.ru/tuva24/index.m3u8
 #EXTINF:-1 tvg-id="TyumenskoeVremya.ru" tvg-name="Тюменское Время" group-title="Региональные" http-user-agent="ExoPlayer2/2.37",Тюменское Время
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
@@ -860,10 +1029,16 @@ http://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 tvg-id="ShchyolkovskoeTV.ru" tvg-name="Щёлковское ТВ" group-title="Региональные" tvg-logo="https://i.imgur.com/0us6l04.png",Щёлковское ТВ
 http://stream0.tv41.ru/live.m3u8
+#EXTINF:-1 tvg-id="sv.regional.c87339891570" tvg-name="Экспресс — Пенза" group-title="Региональные",Экспресс — Пенза
+https://fhtrc6b9861.a.trbcdn.net/livemaster/zolwjjzp0b_testtrk/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.e55394e727da" tvg-name="Эфир — Казань" group-title="Региональные",Эфир — Казань
+http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8
 #EXTINF:-1 tvg-id="sv.echo24-novouralsk" tvg-name="Эхо ТВ 24 — Новоуральск" group-title="Региональные" tvg-logo="https://iptvx.one/picons/echotv24.png",Эхо ТВ 24 — Новоуральск
 http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
 #EXTINF:-1 tvg-id="UgraTV.ru" tvg-name="Югра-ТВ" group-title="Региональные" tvg-logo="https://i.imgur.com/561FRwI.png",Югра-ТВ
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 tvg-id="sv.regional.7dfff3cfe1aa" tvg-name="Югра Трэвел" group-title="Региональные",Югра Трэвел
+http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
 #EXTINF:-1 tvg-id="Yurgan.ru" tvg-name="Юрган" group-title="Региональные",Юрган
 http://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
 #EXTINF:-1 tvg-id="YuTV.ru" tvg-name="ЮТВ — Чебоксары" group-title="Региональные",ЮТВ — Чебоксары
@@ -904,7 +1079,7 @@ https://mhd116.iptv2022.com/x/sOLOPRR-N5nCTfaz6s1SAA,1794383592/streaming/3angel
 #EXTINF:-1 tvg-id="HuzurTV.ru" tvg-name="Хузур ТВ" group-title="Религиозные",Хузур ТВ
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="7tv.ru" tvg-name="7tv" group-title="Телемагазины",7tv
-https://v4.proofix.ru/7tv-live/tracks-v1a1/mono.m3u8
+http://v4.proofix.ru:80/7tv-live/index.m3u8
 #EXTINF:-1 tvg-id="Leomax24.ru" tvg-name="Leomax 24" group-title="Телемагазины" tvg-logo="https://i.imgur.com/qU9ohQu.png",Leomax 24
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 #EXTINF:-1 tvg-id="Luxury.ru" tvg-name="Luxury" group-title="Телемагазины",Luxury
