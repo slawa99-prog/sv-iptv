@@ -15,6 +15,30 @@ import sv_iptv as sv
 
 
 class VisualPolicyTests(unittest.TestCase):
+    def test_confirmed_cinerama_manifest_redirect_is_a_failure(self):
+        source = {'url': 'https://stream8.cinerama.uz/1427/index.m3u8'}
+        with patch.object(sv, 'urlopen') as fetch:
+            response = fetch.return_value.__enter__.return_value
+            response.url = 'https://stream8.cinerama.uz/blocked/index.m3u8'
+            result = sv.check_stream(source, {})
+        self.assertFalse(result['ok'])
+        self.assertFalse(result['inconclusive'])
+        self.assertFalse(result['technical_decode_ok'])
+        self.assertEqual(result['frame_inspection']['evidence'], 'known_placeholder_manifest')
+        response.read.assert_not_called()
+        self.assertTrue(pf.is_cinerama_slate_manifest('https://s1.iptv-24.net/blocked/index.m3u8'))
+        self.assertFalse(pf.is_cinerama_slate_manifest(source['url']))
+        self.assertFalse(pf.is_cinerama_slate_manifest('https://example.com/blocked/index.m3u8'))
+
+    def test_reencoded_cinerama_card_keeps_its_visual_identity(self):
+        path = Path(pf.__file__).with_name('placeholder-templates.json')
+        refs = pf.templates(str(path), path.stat().st_mtime_ns)
+        name, reason, ref = next(t for t in refs if t[0] == 'cinerama-ad-20261111-uz')
+        shifted = bytes(min(255, v + 3) for v in ref)
+        self.assertEqual(pf.match_vector(shifted, refs)['id'], name)
+        self.assertIsNone(pf.match_vector(shifted[::-1], refs))
+        self.assertIsNone(pf.match_vector(shifted, [('other-card', reason, ref)]))
+
     def test_retained_playlist_removes_only_confirmed_slate_urls(self):
         text = '#EXTM3U\n#EXTINF:-1 tvg-id="A.ru",A\nhttps://example.com/a\n#EXTINF:-1 tvg-id="B.ru",B\nhttps://example.com/b\n'
         entries = sv.parse_m3u(text)
