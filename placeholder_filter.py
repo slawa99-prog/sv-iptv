@@ -10,8 +10,17 @@ import math
 from pathlib import Path
 import subprocess
 from functools import lru_cache
+from urllib.parse import urlsplit
 
 WIDTH, HEIGHT = 96, 54
+CINERAMA_CARDS = {"cinerama-ad-20261111-uz", "cinerama-ad-20261111-ru"}
+
+
+def is_cinerama_slate_manifest(url: str) -> bool:
+    target = urlsplit(url)
+    return target.hostname in {"stream8.cinerama.uz", "s1.iptv-24.net"} and target.path in {
+        "/blocked/index.m3u8", "/blocked/tracks-v1a1/mono.m3u8",
+    }
 
 
 def frame_vector(path: Path) -> bytes:
@@ -51,7 +60,10 @@ def match_vector(vector: bytes, references: tuple) -> dict | None:
         return None
     for name, reason, ref in references:
         mae = sum(abs(a-b) for a,b in zip(vector, ref)) / n
-        if mae > 2.0:
+        # Transcoding the CINERAMA card shifts luminance slightly while the
+        # lettering, phone, QR code and TV keep the same pixel structure.
+        max_mae = 4.0 if name in CINERAMA_CARDS else 2.0
+        if mae > max_mae:
             continue
         ref_mean = sum(ref) / n
         ref_centered = [v-ref_mean for v in ref]
@@ -59,7 +71,8 @@ def match_vector(vector: bytes, references: tuple) -> dict | None:
         if not ref_variance or not .85 <= variance / ref_variance <= 1.18:
             continue
         correlation = sum(a*b for a,b in zip(centered,ref_centered)) / math.sqrt(variance*ref_variance)
-        if correlation >= .99:
+        min_correlation = .995 if mae > 2.0 else .99
+        if correlation >= min_correlation:
             return {"id": name, "reason": reason, "mean_pixel_difference": round(mae,4),
                     "correlation": round(correlation,6)}
     return None

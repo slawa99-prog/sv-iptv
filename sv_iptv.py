@@ -169,6 +169,12 @@ def fetch_bytes(url: str, headers=None, timeout=12, limit=4_000_000, expect_hls=
     started = time.monotonic()
     with urlopen(Request(url, headers=request_headers), timeout=timeout) as response:
         validate_url(response.url)
+        if expect_hls and placeholder_filter.is_cinerama_slate_manifest(response.url):
+            raise VisualInspectionError({
+                "state": "blocked_frame", "id": "cinerama-blocked-manifest",
+                "reason": "поток ведёт на рекламную заставку CINERAMA",
+                "evidence": "known_placeholder_manifest", "frames_checked": 0,
+            })
         if response_info is not None:
             response_info.update(describe_response(response, None))
         if resolved is not None:
@@ -705,7 +711,8 @@ def check_stream(item: dict, cfg: dict) -> dict:
             return check_segmented(media_url, text, audio_url, headers, cfg, started)
         except VisualInspectionError as exc:
             blocked = exc.inspection.get('state') == 'blocked_frame'
-            return {'ok': False, 'reason': str(exc), 'technical_decode_ok': True, 'pixels': 0,
+            decoded = exc.inspection.get('evidence') != 'known_placeholder_manifest'
+            return {'ok': False, 'reason': str(exc), 'technical_decode_ok': decoded, 'pixels': 0,
                     'inconclusive': not blocked, 'media_probe_version': MEDIA_PROBE_VERSION,
                     'elapsed': round(time.monotonic() - started, 2),
                     'visual_criteria': visual_signature(), 'frame_inspection': exc.inspection}
@@ -1461,6 +1468,7 @@ def build(cfg: dict, *, tester=check_stream, now: str | None = None, inventory=F
               "retained_playlist_placeholders_removed": pruned,
               "known_placeholder_streams": sum(r.get("frame_inspection", {}).get("state") == "blocked_frame" for r in results.values()),
               "visually_checked_streams": sum(r.get("visual_criteria") == visual_signature() and
+                  r.get("frame_inspection", {}).get("evidence") != "known_placeholder_manifest" and
                   r.get("frame_inspection", {}).get("state") in ("blocked_frame", "no_known_placeholder") for r in results.values()),
               "check_environment": cfg.get("check_environment", "github-actions" if os.environ.get("GITHUB_ACTIONS") == "true" else "local-default"),
               "catalog_channels": len(catalog), "base_catalog_channels": base_catalog_count,
