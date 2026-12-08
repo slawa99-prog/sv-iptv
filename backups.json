@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-07T11:28:36+00:00",
+  "checked_utc": "2026-12-08T04:41:06+00:00",
   "channels": {
     "ChannelOne.ru": [
       {
@@ -10,17 +10,22 @@
     ],
     "Russia1.ru": [
       {
-        "url": "https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8",
-        "headers": {},
-        "success_rate": 0.9643
-      },
-      {
         "url": "https://streaming.televizor-24-tochka.ru/live/5.m3u8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
           "Referer": "https://televizor24tochka.ru/"
         },
-        "success_rate": 0.963
+        "success_rate": 1.0
+      },
+      {
+        "url": "https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8",
+        "headers": {},
+        "success_rate": 0.9643
+      },
+      {
+        "url": "http://dmi3y-tv.online/hls/smotrim/T2/CH_PLANETARTRHD720_SNG.m3u8",
+        "headers": {},
+        "success_rate": 0.9286
       }
     ],
     "NTV.ru": [],
@@ -38,9 +43,9 @@
     ],
     "TVCentr.ru": [
       {
-        "url": "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8",
+        "url": "http://31.148.5.241/kanal_10/index.m3u8",
         "headers": {},
-        "success_rate": 0.92
+        "success_rate": 0.9286
       }
     ],
     "RENTV.ru": [],
@@ -59,6 +64,8 @@
       }
     ],
     "STS.ru": [],
+    "Domashniy.ru": [],
+    "Friday.ru": [],
     "Zvezda.ru": [
       {
         "url": "http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist_sdhigh.m3u8",
@@ -91,27 +98,26 @@
       }
     ],
     "360News.ru": [],
-    "GovoritMoskva.ru": [],
     "Izvestia.ru": [
       {
         "url": "http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v2a1/mono.ts.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
-        "success_rate": 0.9167
+        "success_rate": 0.9231
       }
     ],
     "KrikTV.ru": [
       {
         "url": "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8",
-        "headers": {
-          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
-        },
+        "headers": {},
         "success_rate": 1.0
       },
       {
         "url": "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8",
-        "headers": {},
+        "headers": {
+          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+        },
         "success_rate": 1.0
       },
       {
@@ -126,7 +132,7 @@
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
-        "success_rate": 0.9444
+        "success_rate": 0.9474
       }
     ],
     "Mir24.ru": [],
@@ -156,26 +162,26 @@
         "success_rate": 0.9286
       }
     ],
-    "Bollywood.ru": [],
     "Hollywood.ru": [],
     "StarCinema.ru": [],
-    "vijuTV1000.ru": [],
     "vijuTV1000action.ru": [],
     "vijuPlusMegahit.ru": [],
-    "Blokbaster.ru": [],
     "Domkino.ru": [],
-    "Dorama.ru": [],
+    "DomkinoPremium.ru": [
+      {
+        "url": "http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+        "headers": {},
+        "success_rate": 1.0
+      }
+    ],
     "IndiyskoyeKino.ru": [
       {
-        "url": "https://mhd128.iptv2022.com/p/PGyRg-Z3qM2QRTKq_JfaYg,1761072315/streaming/india/324/1/tracks-v5a1/mono.m3u8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0"
-        },
-        "success_rate": 0.9
+        "url": "http://s2.00x00.es/10133/index.m3u8?token=0C0BB8C458E3",
+        "headers": {},
+        "success_rate": 1.0
       }
     ],
     "KinoTV.ru": [],
-    "Kinopokaz.ru": [],
     "Kinoseriya.ru": [
       {
         "url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
@@ -183,21 +189,22 @@
         "success_rate": 0.9286
       }
     ],
+    "Kinouzhas.ru": [],
     "MosfilmGoldCollection.ru": [
       {
         "url": "http://s2.00x00.es/10208/index.m3u8?token=0C0BB8C458E3",
         "headers": {},
-        "success_rate": 0.9444
+        "success_rate": 0.9474
       }
     ],
     "Muzhskoekino.ru": [
       {
-        "url": "http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
+        "url": "http://s2.00x00.es/10180/index.m3u8?token=0C0BB8C458E3",
         "headers": {},
-        "success_rate": 0.9583
+        "success_rate": 1.0
       }
     ],
-    "Nashemuzhskoe.ru": [],
+    "Nashe.ru": [],
     "NTVSeries.ru": [
       {
         "url": "http://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8",
@@ -209,23 +216,20 @@
     ],
     "Premialnoe.ru": [],
     "RusskiyBestseller.ru": [],
-    "RusskiyDetektiv.ru": [],
     "Russkiyroman.ru": [],
     "Smotrim100Klassika.ru": [
-      {
-        "url": "http://dmi3y-tv.online/hls/smotrim/CH_CLASSICAHD.m3u8",
-        "headers": {},
-        "success_rate": 0.9643
-      },
       {
         "url": "https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8",
         "headers": {},
         "success_rate": 0.9643
+      },
+      {
+        "url": "http://dmi3y-tv.online/hls/smotrim/CH_CLASSICAHD.m3u8",
+        "headers": {},
+        "success_rate": 0.9643
       }
     ],
-    "Hit.ru": [],
     "HorosheeKino.ru": [],
-    "Shokiruyushchee.ru": [],
     "Balabol.ru": [],
     "Nevskiy.ru": [
       {
@@ -239,6 +243,11 @@
     "Skorayapomoshch.ru": [],
     "SmotrimChestnyyDetektiv.ru": [
       {
+        "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8",
         "headers": {},
         "success_rate": 1.0
@@ -251,9 +260,9 @@
         "success_rate": 1.0
       },
       {
-        "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8",
+        "url": "http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
         "headers": {},
-        "success_rate": 1.0
+        "success_rate": 0.9583
       }
     ],
     "Shef.ru": [
@@ -267,7 +276,7 @@
       {
         "url": "http://85.117.61.84/black/index.m3u8",
         "headers": {},
-        "success_rate": 0.9286
+        "success_rate": 0.9643
       }
     ],
     "2x2.ru": [
@@ -290,7 +299,7 @@
         "success_rate": 0.9643
       }
     ],
-    "Komediynoe.ru": [],
+    "OTVPrim.ru": [],
     "Subbota.ru": [],
     "BabyTime.ru": [
       {
@@ -313,7 +322,6 @@
         "success_rate": 1.0
       }
     ],
-    "TiJi.ru": [],
     "RadostMoya.ru": [
       {
         "url": "http://dmitry-tv.ddns.net/hls/CH_RADOSTMOYA.m3u8",
@@ -359,17 +367,17 @@
     ],
     "Tamyr.ru": [
       {
+        "url": "http://bsttv.bonus-tv.ru:80/cdn/tamyr/playlist.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "http://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
         "url": "https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://bsttv.bonus-tv.ru:80/cdn/tamyr/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
@@ -394,26 +402,32 @@
       },
       {
         "url": "http://s1.tv-nano.com/Nano_rec/index.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://s1.tv-nano.com/Nano_rec/index.m3u8",
         "headers": {
           "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
         },
         "success_rate": 1.0
-      }
-    ],
-    "Nauka.ru": [],
-    "Smotrim100Fakty.ru": [
-      {
-        "url": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
-        "headers": {},
-        "success_rate": 0.9286
       },
       {
+        "url": "http://s1.tv-nano.com/Nano_rec/index.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      }
+    ],
+    "Nauka.ru": [
+      {
+        "url": "http://vod.tuva.ru/nauka2/index.m3u8",
+        "headers": {},
+        "success_rate": 0.9
+      }
+    ],
+    "Smotrim100Fakty.ru": [
+      {
         "url": "https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8",
+        "headers": {},
+        "success_rate": 0.9643
+      },
+      {
+        "url": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
         "headers": {},
         "success_rate": 0.9286
       }
@@ -435,13 +449,6 @@
         "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/index.m3u8",
         "headers": {},
         "success_rate": 0.95
-      },
-      {
-        "url": "http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8",
-        "headers": {
-          "User-Agent": "Player (Linux; Android 11)"
-        },
-        "success_rate": 0.9167
       }
     ],
     "BRIDGEHits.ru": [],
@@ -525,11 +532,6 @@
           "User-Agent": "Player (Linux; Android 11)"
         },
         "success_rate": 1.0
-      },
-      {
-        "url": "https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/ts-eu-w1-n2/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/cb573d1e786c678f9bd43d6fcef04382847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a9734cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7a9b30846d13df5e0014a957e14fa83439fd501b385865883438422a716c895f2dad1148be4ef598d6f77a02022405fbdc213b1c853b1d69b6d3c8f795a297437c790e335caa1e43d277debf6cac505b5739cc84d290146e935c8054de3dd4bd31b4d0fca325a8dff082b18b7cd5a2e03a8e4ab8bc1f852d769d6adf3d47f7098b94136178925ef2b253c9fead854aaf755c7e66dd5ef292a31cec711c0ddaad5bbf9cd6b8c35c6c2c39d3f6947774b57d50aecc93b9b61f6509ce33f6d1c414da69f15e383da553f2b0fa5884cdb1e1ef68adfd6915e759a2e4b1adb61df5a176583613f2bab7eafe84906e311038b3132ec4b75d1128edf02c1e78ab5486bcf9dad24d860e0b206d78c728a652e560fb6b2611f724573d4e1711e721ee740f7d8deee670363bda39a1ea19bfcbb9471df2d11bc632dc24e2570a8eeb9ce62ec/147/854x480_1724104/index.m3u8",
-        "headers": {},
-        "success_rate": 1.0
       }
     ],
     "ShansonTV.ru": [],
@@ -547,15 +549,15 @@
     "Ministerstvoidey.ru": [],
     "Channel12.ru": [
       {
+        "url": "http://12channel.bonus-tv.ru/cdn/12channel/playlist_sdhigh.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "https://12channel.bonus-tv.ru/cdn/12channel/playlist_hdhigh.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://12channel.bonus-tv.ru/cdn/12channel/playlist_sdhigh.m3u8",
-        "headers": {},
         "success_rate": 1.0
       },
       {
@@ -689,7 +691,6 @@
       }
     ],
     "DumaTV.ru": [],
-    "Dushevnoe.ru": [],
     "Eurasia.ru": [],
     "Enisey.ru": [
       {
@@ -697,21 +698,25 @@
         "headers": {
           "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
         },
-        "success_rate": 0.9615
+        "success_rate": 0.963
+      },
+      {
+        "url": "http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
+        "headers": {},
+        "success_rate": 0.9286
       }
     ],
-    "ZagorodnayaZhizn.ru": [],
     "ZvezdaPlus.ru": [
-      {
-        "url": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
       {
         "url": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 10)"
         },
+        "success_rate": 1.0
+      },
+      {
+        "url": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8",
+        "headers": {},
         "success_rate": 1.0
       },
       {
@@ -722,31 +727,26 @@
     ],
     "Ingushetia.ru": [
       {
-        "url": "https://ingushetia.mediacdn.ru/cdn/ingushetia/tracks-v1a1/mono.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
         "url": "https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
         "success_rate": 1.0
+      },
+      {
+        "url": "https://ingushetia.mediacdn.ru/cdn/ingushetia/tracks-v1a1/mono.m3u8",
+        "headers": {},
+        "success_rate": 1.0
       }
     ],
     "KongressTV.ru": [
       {
-        "url": "https://live-4.otcnet.ru/504/135/480p/index.m3u8",
+        "url": "https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
         "url": "https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8",
         "headers": {},
         "success_rate": 1.0
       }
@@ -758,7 +758,13 @@
         "success_rate": 1.0
       }
     ],
-    "Moskva24.ru": [],
+    "Moskva24.ru": [
+      {
+        "url": "https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8",
+        "headers": {},
+        "success_rate": 0.9286
+      }
+    ],
     "NVKSakha.ru": [
       {
         "url": "http://live-saha.cdnvideo.ru/saha2/saha_live.smil/tracks-v2a1/mono.m3u8",
@@ -788,13 +794,7 @@
         "success_rate": 0.9286
       }
     ],
-    "OsetiyaIryston.ru": [
-      {
-        "url": "http://catchup.videoline.ru/iriston/tracks-v1a1/mono.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      }
-    ],
+    "OsetiyaIryston.ru": [],
     "Prodvizhenie.ru": [
       {
         "url": "http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8",
@@ -809,14 +809,9 @@
     ],
     "Prosveshchenie.ru": [
       {
-        "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://cdn-01.bonus-tv.ru:80/prosveschenie_edge/index.m3u8",
+        "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8",
         "headers": {
-          "User-Agent": "Player (Linux; Android 11)"
+          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
         },
         "success_rate": 1.0
       },
@@ -828,14 +823,13 @@
         "success_rate": 1.0
       },
       {
-        "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8",
+        "url": "http://cdn-01.bonus-tv.ru:80/prosveschenie_edge/index.m3u8",
         "headers": {
-          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+          "User-Agent": "Player (Linux; Android 11)"
         },
         "success_rate": 1.0
       }
     ],
-    "Retro.ru": [],
     "Rus.ru": [],
     "Salyam.ru": [
       {
@@ -846,15 +840,15 @@
         "success_rate": 1.0
       },
       {
+        "url": "http://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
-        "headers": {},
         "success_rate": 1.0
       },
       {
@@ -889,6 +883,11 @@
       }
     ],
     "TNVPlanet.ru": [
+      {
+        "url": "https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8",
+        "headers": {},
+        "success_rate": 0.9333
+      },
       {
         "url": "http://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8",
         "headers": {
@@ -953,12 +952,17 @@
       {
         "url": "http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==",
         "headers": {},
-        "success_rate": 0.9643
+        "success_rate": 1.0
       },
       {
         "url": "http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8",
         "headers": {},
         "success_rate": 0.9643
+      },
+      {
+        "url": "https://stitch.teletarget.ru/peerstv/terra/index.m3u8",
+        "headers": {},
+        "success_rate": 0.9286
       }
     ],
     "Muzhskoy.ru": [],
@@ -991,27 +995,27 @@
         "success_rate": 1.0
       },
       {
-        "url": "http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS1HD.m3u8",
+        "url": "https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8",
+        "url": "http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS1HD.m3u8",
         "headers": {},
         "success_rate": 1.0
       }
     ],
     "Belarus2.by": [
       {
+        "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS2.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
-        "success_rate": 1.0
-      },
-      {
-        "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
-        "headers": {},
         "success_rate": 1.0
       },
       {
@@ -1029,12 +1033,12 @@
         "success_rate": 1.0
       },
       {
-        "url": "https://edge53.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+        "url": "http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS24HD.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS24HD.m3u8",
+        "url": "https://edge53.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
@@ -1058,36 +1062,36 @@
       {
         "url": "https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w1684528521_b5160000_sleng.m3u8",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
+          "User-Agent": "Player (Linux; Android 11)"
         },
         "success_rate": 1.0
       },
       {
         "url": "https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w1684528521_b5160000_sleng.m3u8",
         "headers": {
-          "User-Agent": "Player (Linux; Android 11)"
+          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
         },
         "success_rate": 1.0
       }
     ],
     "Belarus5.by": [
       {
-        "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_w1496692200_b1460000_sleng.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
         "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
+        "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_w1049318557_b2660000_sleng.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
+        "url": "https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_w1496692200_b1460000_sleng.m3u8",
         "headers": {},
         "success_rate": 1.0
       }
@@ -1101,7 +1105,7 @@
       {
         "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
         "headers": {},
-        "success_rate": 0.9643
+        "success_rate": 1.0
       }
     ],
     "CurrentTimeTV.cz": [
@@ -1132,10 +1136,9 @@
       }
     ],
     "Home4K.ru": [],
-    "Lugansk24.ua": [],
+    "Leomax24.ru": [],
     "Magnat.ru": [],
     "NashaTema.ru": [],
-    "ObshchestvennoeNezavisimoeTelevidenie.ua": [],
     "PerviyInformationniy.by": [
       {
         "url": "https://edge50.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/chunklist_b1010000_sleng.m3u8",
@@ -1176,15 +1179,17 @@
     "STV.by": [],
     "TBNBaltia.ee": [
       {
-        "url": "http://dc.tbnbaltia.eu:8088/dvr/tracks-v1a1/index.m3u8",
+        "url": "http://dc.tbnbaltia.eu:8088/dvr/tracks-v1a1/rewind-21600.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
         "success_rate": 1.0
       },
       {
-        "url": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
-        "headers": {},
+        "url": "http://dc.tbnbaltia.eu:8088/dvr/tracks-v1a1/index.m3u8",
+        "headers": {
+          "User-Agent": "Player (Linux; Android 11)"
+        },
         "success_rate": 1.0
       },
       {
@@ -1197,6 +1202,11 @@
         "headers": {
           "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
         },
+        "success_rate": 1.0
+      },
+      {
+        "url": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
+        "headers": {},
         "success_rate": 1.0
       }
     ],
@@ -1212,7 +1222,6 @@
         "success_rate": 1.0
       }
     ],
-    "TSV.md": [],
     "TVManaRusskiy.pt": [
       {
         "url": "https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8",
@@ -1229,6 +1238,7 @@
         "success_rate": 1.0
       }
     ],
+    "Volleyball.ru": [],
     "Yuvelirochka.ru": [
       {
         "url": "http://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
@@ -1250,11 +1260,6 @@
     ],
     "HuzurTV.ru": [
       {
-        "url": "http://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
         "url": "http://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/tracks-v1a1/mono.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 10)"
@@ -1267,13 +1272,16 @@
         "success_rate": 1.0
       },
       {
+        "url": "http://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
         "url": "http://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/tracks-v1a1a1/mono.m3u8",
         "headers": {},
         "success_rate": 1.0
       }
     ],
-    "IllusionPlus.ru": [],
-    "Kinoliving.ru": [],
     "MatchFutbol3.ru": [],
     "Mordoviya24.ru": [
       {
@@ -1291,27 +1299,27 @@
         "success_rate": 0.9565
       },
       {
+        "url": "http://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8",
+        "headers": {},
+        "success_rate": 0.9545
+      },
+      {
         "url": "https://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8",
         "headers": {},
         "success_rate": 0.9286
-      },
-      {
-        "url": "http://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8",
-        "headers": {},
-        "success_rate": 0.9091
       }
     ],
     "MTVVolgograd.ru": [
-      {
-        "url": "http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/tracks-v1a1/mono.m3u8",
-        "headers": {},
-        "success_rate": 0.9643
-      },
       {
         "url": "http://hls-volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
+        "success_rate": 0.9643
+      },
+      {
+        "url": "http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/tracks-v1a1/mono.m3u8",
+        "headers": {},
         "success_rate": 0.9643
       },
       {
@@ -1322,36 +1330,27 @@
     ],
     "PerviyKrymskiy.ru": [
       {
-        "url": "http://live1.trkcrimea.ru/1tvcrimea.m3u8",
-        "headers": {},
-        "success_rate": 1.0
+        "url": "http://live1.1tvcrimea.ru/1tvcrimea.m3u8",
+        "headers": {
+          "User-Agent": "Player (Linux; Android 11)"
+        },
+        "success_rate": 0.9643
       },
       {
         "url": "http://live1.1tvcrimea.ru/1tvcrimea.m3u8",
         "headers": {},
-        "success_rate": 0.96
+        "success_rate": 0.9615
       }
     ],
     "RedLine.ru": [],
-    "RusskiyIllusion.ru": [],
     "Smotrim100Prazdnik.ru": [
       {
-        "url": "https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8",
+        "url": "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
         "headers": {},
         "success_rate": 0.9286
       }
     ],
     "sv.echo24-novouralsk": [
-      {
-        "url": "http://stream.novouralsk-news.ru/echotv24/live.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
       {
         "url": "http://stream.novouralsk-news.ru/echotv24/live.m3u8",
         "headers": {
@@ -1365,11 +1364,21 @@
           "User-Agent": "Player (Linux; Android 10)"
         },
         "success_rate": 1.0
+      },
+      {
+        "url": "http://stream.novouralsk-news.ru/echotv24/live.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
+        "url": "http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8",
+        "headers": {},
+        "success_rate": 1.0
       }
     ],
     "sv.prnk": [
       {
-        "url": "http://serv25.vintera.tv:8081/1pnk/prnk/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8xMy8yMDI1IDEyOjQ5OjM0IEFNJmhhc2hfdmFsdWU9SC9uVEJEcTFLeDhaRG83MFVwSVBDQT09JnZhbGlkbWludXRlcz00ODA=",
+        "url": "https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
@@ -1381,29 +1390,27 @@
         "success_rate": 1.0
       },
       {
-        "url": "https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
         "url": "https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
         },
         "success_rate": 1.0
+      },
+      {
+        "url": "http://serv25.vintera.tv:8081/1pnk/prnk/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8xMy8yMDI1IDEyOjQ5OjM0IEFNJmhhc2hfdmFsdWU9SC9uVEJEcTFLeDhaRG83MFVwSVBDQT09JnZhbGlkbWludXRlcz00ODA=",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
+        "url": "http://serv25.vintera.tv:8081/1pnk/prnk/playlist.m3u8",
+        "headers": {},
+        "success_rate": 0.9444
       }
     ],
     "sv.sarov24": [
       {
         "url": "http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8",
         "headers": {
-          "User-Agent": "Player (Linux; Android 11)"
-        },
-        "success_rate": 1.0
-      },
-      {
-        "url": "http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8",
-        "headers": {
           "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
         },
         "success_rate": 1.0
@@ -1411,7 +1418,7 @@
       {
         "url": "http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8",
         "headers": {
-          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+          "User-Agent": "Player (Linux; Android 11)"
         },
         "success_rate": 1.0
       },
@@ -1419,31 +1426,24 @@
         "url": "http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
+      },
+      {
+        "url": "http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8",
+        "headers": {
+          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+        },
+        "success_rate": 1.0
       }
     ],
     "sv.tass": [
-      {
-        "url": "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/chunklist.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
       {
         "url": "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "http://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8",
-        "headers": {
-          "User-Agent": "Player (Linux; Android 11)"
-        },
-        "success_rate": 1.0
-      },
-      {
-        "url": "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8",
-        "headers": {
-          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
-        },
+        "url": "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/chunklist.m3u8",
+        "headers": {},
         "success_rate": 1.0
       },
       {
@@ -1452,22 +1452,27 @@
           "User-Agent": "Player (Linux; Android 10)"
         },
         "success_rate": 1.0
+      },
+      {
+        "url": "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8",
+        "headers": {
+          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+        },
+        "success_rate": 1.0
+      },
+      {
+        "url": "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8",
+        "headers": {},
+        "success_rate": 0.9583
       }
     ],
     "Telplus.ru": [],
     "TV21.ru": [],
-    "TV3.ru": [
-      {
-        "url": "http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471",
-        "headers": {},
-        "success_rate": 0.9524
-      }
-    ],
     "UniverTV.ru": [
       {
         "url": "http://cdn.universmotri.ru/live/smil:mbr.smil/chunklist_b1328000_slru.m3u8",
         "headers": {},
-        "success_rate": 0.95
+        "success_rate": 0.9524
       },
       {
         "url": "http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8",
@@ -1475,12 +1480,12 @@
         "success_rate": 0.92
       },
       {
-        "url": "http://dmi3y-tv.online/hls/region/CH_UNIVER_KZN.m3u8",
+        "url": "https://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8",
         "headers": {},
         "success_rate": 0.9167
       },
       {
-        "url": "https://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8",
+        "url": "http://dmi3y-tv.online/hls/region/CH_UNIVER_KZN.m3u8",
         "headers": {},
         "success_rate": 0.9167
       }
@@ -1516,57 +1521,28 @@
       }
     ],
     "Crimea24.ru": [],
-    "PervyyRespublikanskiy.ru": [],
-    "Bolt.ru": [],
-    "StarFamily.ru": [
-      {
-        "url": "http://s2.00x00.es/10191/index.m3u8?token=0C0BB8C458E3",
-        "headers": {},
-        "success_rate": 1.0
-      }
-    ],
-    "STARTAir.ru": [],
-    "STARTWorld.ru": [],
     "vijuTV1000novella.ru": [
       {
-        "url": "https://live.uspeh.my/8973/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott",
+        "url": "http://s2.00x00.es/10114/index.m3u8?token=0C0BB8C458E3",
         "headers": {},
         "success_rate": 1.0
       }
     ],
     "Kineko.ru": [
       {
-        "url": "https://live.uspeh.my/8944/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
-        "url": "https://live.uspeh.my/8370/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott",
+        "url": "http://s2.00x00.es/10220/index.m3u8?token=0C0BB8C458E3",
         "headers": {},
         "success_rate": 1.0
       }
     ],
     "Kino24.ru": [
       {
-        "url": "http://venera.movify.tv/Kino24Ru/tracks-v1a1/mono.ts.m3u8",
-        "headers": {},
-        "success_rate": 0.9643
-      }
-    ],
-    "NashKinopokaz.ru": [
-      {
-        "url": "http://ott.server-iptv.live/666/video.m3u8?token=M4f082ab4c",
+        "url": "http://s2.00x00.es/10209/index.m3u8?token=0C0BB8C458E3",
         "headers": {},
         "success_rate": 1.0
-      },
-      {
-        "url": "http://s2.00x00.es/10199/index.m3u8?token=0C0BB8C458E3",
-        "headers": {},
-        "success_rate": 0.9444
       }
     ],
     "Ostrosyuzhetnoye.ru": [],
-    "Patriot.ru": [],
     "FeniksplusKino.ru": [],
     "A2.ru": [
       {
@@ -1575,14 +1551,25 @@
         "success_rate": 0.9286
       }
     ],
-    "MirSeriala.ru": [],
+    "MirSeriala.ru": [
+      {
+        "url": "http://s2.00x00.es/10145/index.m3u8?token=0C0BB8C458E3",
+        "headers": {},
+        "success_rate": 0.9474
+      },
+      {
+        "url": "http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3",
+        "headers": {},
+        "success_rate": 0.9231
+      }
+    ],
     "NTVHit.ru": [
       {
         "url": "http://cdn.ntv.ru/th_hit/tracks-v1a1/mono.m3u8",
         "headers": {
           "User-Agent": "SmartTV"
         },
-        "success_rate": 0.963
+        "success_rate": 0.9643
       },
       {
         "url": "http://cdn.ntv.ru/th_style/playlist.m3u8",
@@ -1618,6 +1605,11 @@
         "success_rate": 0.95
       },
       {
+        "url": "http://dmi3y-tv.online/hls/smotrim/CH_LYUBOVHD.m3u8",
+        "headers": {},
+        "success_rate": 0.9474
+      },
+      {
         "url": "https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8",
         "headers": {},
         "success_rate": 0.9286
@@ -1627,13 +1619,19 @@
       {
         "url": "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
         "headers": {},
-        "success_rate": 0.9286
+        "success_rate": 0.9643
       }
     ],
     "Channel8.ru": [],
+    "India.ru": [],
     "CartoonClassics.ru": [],
     "RussianExtreme.ru": [],
     "Maidan.ru": [
+      {
+        "url": "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
+        "headers": {},
+        "success_rate": 0.9643
+      },
       {
         "url": "http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
         "headers": {
@@ -1653,7 +1651,7 @@
         "headers": {
           "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
         },
-        "success_rate": 0.9231
+        "success_rate": 0.9259
       }
     ],
     "Channel10.ru": [
@@ -1680,15 +1678,15 @@
     "AstrahanRuTV.ru": [],
     "SochiLive.ru": [
       {
-        "url": "http://serv30.vintera.tv:8081/sochilive_site/sochi_stream/playlist.m3u8",
-        "headers": {},
-        "success_rate": 0.9643
-      },
-      {
         "url": "http://serv30.vintera.tv:8081/sochi/sochi_stream/chunks.m3u8",
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
+        "success_rate": 0.9643
+      },
+      {
+        "url": "http://serv30.vintera.tv:8081/sochilive_site/sochi_stream/playlist.m3u8",
+        "headers": {},
         "success_rate": 0.9643
       },
       {
@@ -1712,6 +1710,11 @@
         "url": "http://dmi3y-tv.online/hls/smotrim/region/CH_BASHKORTOSTAN24_UFA.m3u8",
         "headers": {},
         "success_rate": 0.9286
+      },
+      {
+        "url": "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
+        "headers": {},
+        "success_rate": 0.9
       }
     ],
     "Vetta24.ru": [],
@@ -1724,15 +1727,15 @@
         "success_rate": 1.0
       },
       {
-        "url": "https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=r8YslAvtusCqqUr9A7abNA&e=2093347118",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
         "url": "https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=560d2u08t8y-K9uemWRRvA&e=2085053413&scheme=https",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
+        "success_rate": 1.0
+      },
+      {
+        "url": "https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=r8YslAvtusCqqUr9A7abNA&e=2093347118",
+        "headers": {},
         "success_rate": 1.0
       },
       {
@@ -1833,14 +1836,14 @@
       {
         "url": "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
+          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
         },
-        "success_rate": 0.96
+        "success_rate": 0.9615
       },
       {
         "url": "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8",
         "headers": {
-          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
         },
         "success_rate": 0.96
       },
@@ -1854,20 +1857,26 @@
     ],
     "ProLyubov.ru": [
       {
-        "url": "https://live.uspeh.my/8940/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott",
+        "url": "http://s2.00x00.es/10201/index.m3u8?token=0C0BB8C458E3",
         "headers": {},
         "success_rate": 1.0
       }
     ],
     "Radio1.ru": [],
     "RadioRossii.ru": [],
-    "S1.ru": [],
+    "S1.ru": [
+      {
+        "url": "http://sitv.ru/hls/stv.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      }
+    ],
     "86.ru": [],
     "Samara24.ru": [
       {
         "url": "https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/track_105_c67f9dc0/chunklist.m3u8",
         "headers": {},
-        "success_rate": 0.92
+        "success_rate": 0.9231
       }
     ],
     "SanktPeterburg.ru": [],
@@ -1877,12 +1886,11 @@
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0"
         },
-        "success_rate": 0.9167
+        "success_rate": 0.92
       }
     ],
     "ShchyolkovskoeTV.ru": [],
     "3ABNRussia.ru": [],
-    "Tayna.ru": [],
     "Almaznyykray.ru": [
       {
         "url": "https://stream.almaz-media.tv:8080/hls/720.m3u8",
@@ -1891,40 +1899,33 @@
       }
     ],
     "Katun24.ru": [],
-    "PervyyTulskiy.ru": [
-      {
-        "url": "http://5.164.24.83/tula/1tv_low/index.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      }
-    ],
+    "PervyyTulskiy.ru": [],
     "Saratov24.ru": [],
     "Tatarstan24.ru": [],
     "Yakutiya24.ru": [
       {
-        "url": "http://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/tracks-v1a1/mono.m3u8",
+        "url": "http://live-saha.cdnvideo.ru/saha/yak24rtmp/playlist.m3u8",
         "headers": {},
         "success_rate": 0.9286
       },
       {
-        "url": "http://live-saha.cdnvideo.ru/saha/yak24rtmp/playlist.m3u8",
+        "url": "http://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/tracks-v1a1/mono.m3u8",
         "headers": {},
         "success_rate": 0.9286
       }
     ],
     "Mamont.ru": [
       {
-        "url": "http://live-saha.cdnvideo.ru/saha2/mamont_live.smil/tracks-v2a1/mono.m3u8",
+        "url": "http://live-saha.cdnvideo.ru/saha/mamont/playlist.m3u8",
         "headers": {},
         "success_rate": 0.9643
       },
       {
-        "url": "http://live-saha.cdnvideo.ru/saha/mamont/playlist.m3u8",
+        "url": "http://live-saha.cdnvideo.ru/saha2/mamont_live.smil/tracks-v2a1/mono.m3u8",
         "headers": {},
-        "success_rate": 0.9286
+        "success_rate": 0.9643
       }
     ],
-    "ZharaTV.ru": [],
     "OTVChelyabinsk.ru": [
       {
         "url": "https://vd.obltv.ru/watch/air_hd.m3u8",
@@ -1973,7 +1974,6 @@
       }
     ],
     "TVRUS.de": [],
-    "ViasatKinoWorld.ua": [],
     "NTVStilzhizn.ru": [
       {
         "url": "https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8",
@@ -1987,7 +1987,7 @@
         "headers": {
           "User-Agent": "Player (Linux; Android 11)"
         },
-        "success_rate": 0.92
+        "success_rate": 0.9231
       }
     ],
     "NovoeRadio.ru": [
@@ -1997,7 +1997,6 @@
         "success_rate": 1.0
       }
     ],
-    "sv.zhivi-aktivno": [],
     "CentralTV.ru": [
       {
         "url": "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8",
@@ -2010,7 +2009,7 @@
       {
         "url": "http://tv.streams.baikal-telecom.net:8080/RT_DOC/tracks-v1a1/mono.m3u8",
         "headers": {
-          "User-Agent": "Dalvik/2.1.0"
+          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
         },
         "success_rate": 1.0
       },
@@ -2018,23 +2017,9 @@
         "url": "http://tv.streams.baikal-telecom.net:8080/RT_DOC/tracks-v1a1/mono.m3u8",
         "headers": {},
         "success_rate": 1.0
-      },
-      {
-        "url": "http://tv.streams.baikal-telecom.net:8080/RT_DOC/tracks-v1a1/mono.m3u8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
-        },
-        "success_rate": 1.0
       }
     ],
     "TVGuberniya.ru": [
-      {
-        "url": "http://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8",
-        "headers": {
-          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
-        },
-        "success_rate": 1.0
-      },
       {
         "url": "http://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8",
         "headers": {},
@@ -2046,9 +2031,23 @@
           "User-Agent": "Player (Linux; Android 10)"
         },
         "success_rate": 1.0
+      },
+      {
+        "url": "http://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8",
+        "headers": {
+          "User-Agent": "TiviMate/2.8.0 (Linux; Android 11)"
+        },
+        "success_rate": 1.0
       }
     ],
     "KaleidoscopeTV.ru": [
+      {
+        "url": "http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
+        },
+        "success_rate": 1.0
+      },
       {
         "url": "http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==",
         "headers": {},
@@ -2058,47 +2057,40 @@
         "url": "http://cdn-01.bonus-tv.ru/Kaleidoskop_edge/tracks-v1a1/mono.m3u8",
         "headers": {},
         "success_rate": 1.0
-      },
-      {
-        "url": "http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.69"
-        },
-        "success_rate": 1.0
       }
     ],
     "Sibir24.ru": [
       {
-        "url": "http://dmi3y-tv.online/hls/smotrim/region/CH_SIBIR24_NSK.m3u8",
+        "url": "http://dmi3y-tv.online/hls/smotrim/region/CH_SIBIR24HD_NSK.m3u8",
         "headers": {},
-        "success_rate": 0.9286
+        "success_rate": 0.9643
       },
       {
-        "url": "http://dmi3y-tv.online/hls/smotrim/region/CH_SIBIR24HD_NSK.m3u8",
+        "url": "http://dmi3y-tv.online/hls/smotrim/region/CH_SIBIR24_NSK.m3u8",
         "headers": {},
         "success_rate": 0.9286
       }
     ],
     "Belarus4.by": [
       {
-        "url": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
+        "url": "http://46.56.85.151:8080/0.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "http://46.56.85.151:8080/0.m3u8",
+        "url": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       }
     ],
     "KabbalaTV.ru": [
       {
-        "url": "http://edge2.uk.kab.tv/rtplive/kabtv-rus-medium.stream/playlist.m3u8",
+        "url": "https://edge2.uk.kab.tv/live/tvrus-rus-medium/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "https://edge2.uk.kab.tv/live/tvrus-rus-medium/playlist.m3u8",
+        "url": "http://edge2.uk.kab.tv/rtplive/kabtv-rus-medium.stream/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
@@ -2108,7 +2100,6 @@
         "success_rate": 1.0
       }
     ],
-    "Kino1.ru": [],
     "DiscoveryChannel.ru": [],
     "FoodNetwork.ru": [
       {
@@ -2141,16 +2132,26 @@
         "success_rate": 1.0
       }
     ],
-    "FX.ru": [],
-    "FXLife.ru": [
+    "Scream.ru": [],
+    "FX.ru": [
       {
-        "url": "https://live.uspeh.my/8052/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott",
+        "url": "https://live.uspeh.my/8051/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott",
         "headers": {},
-        "success_rate": 0.6667
+        "success_rate": 1.0
       }
     ],
-    "Kino2.ru": [],
-    "Nicktoons.ru": [],
+    "FXLife.ru": [],
+    "VseTV.ru": [],
+    "SovetskoeKino.ru": [],
+    "Nicktoons.ru": [
+      {
+        "url": "http://88.212.7.14/live/nicktoons_hungary/index.m3u8",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "success_rate": 0.9286
+      }
+    ],
     "Luxury.ru": [
       {
         "url": "http://s1.tv-nano.com/Luxury_rec/video.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw",
@@ -2175,7 +2176,6 @@
         "success_rate": 1.0
       }
     ],
-    "Detskoekino.ru": [],
     "JoyCook.ru": [
       {
         "url": "https://stitch.teletarget.ru/peerstv/joycook/index.m3u8",
@@ -2185,29 +2185,27 @@
     ],
     "TVMChannel.ru": [
       {
-        "url": "http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/mono.m3u8",
-        "headers": {},
-        "success_rate": 1.0
-      },
-      {
         "url": "http://cdn-01.bonus-tv.ru/tvm_edge/playlist.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/index.m3u8",
-        "headers": {
-          "User-Agent": "Player (Linux; Android 11)"
-        },
-        "success_rate": 1.0
-      },
-      {
-        "url": "https://cdn-01.bonus-tv.ru/tvm_edge/index.m3u8",
+        "url": "http://dmi3y-tv.online/hls/CH_TVMCHANNEL.m3u8",
         "headers": {},
         "success_rate": 1.0
       },
       {
-        "url": "http://dmi3y-tv.online/hls/CH_TVMCHANNEL.m3u8",
+        "url": "http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/mono.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
+        "url": "http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8",
+        "headers": {},
+        "success_rate": 1.0
+      },
+      {
+        "url": "https://cdn-01.bonus-tv.ru/tvm_edge/index.m3u8",
         "headers": {},
         "success_rate": 1.0
       }
@@ -2216,6 +2214,7 @@
     "TyumenskoeVremya.ru": [],
     "NNTV.ru": [],
     "TerraInkognita.ru": [],
+    "WorldFashionChannel.ru": [],
     "TMTV.ru": [
       {
         "url": "https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8",
@@ -2227,8 +2226,13 @@
     ],
     "Kuzbass1.ru": [],
     "VTV.by": [],
-    "Kamedi.ru": [],
-    "Romantichnoe.ru": [],
+    "Romantichnoe.ru": [
+      {
+        "url": "http://s2.00x00.es/10204/index.m3u8?token=0C0BB8C458E3",
+        "headers": {},
+        "success_rate": 0.9474
+      }
+    ],
     "KidsTV.ru": [],
     "Channel5International.ru": [
       {
@@ -2239,9 +2243,9 @@
         "success_rate": 0.9643
       }
     ],
-    "FamilyJam.ru": [],
     "GNC.kz": [],
     "SonyChannel.ru": [],
+    "Sumiko.ru": [],
     "TuganTel.ru": [],
     "UltraHDCinema.ru": []
   }
