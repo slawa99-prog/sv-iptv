@@ -6,10 +6,10 @@
 
 | Название | Ссылка для Televizo | Записей | Последняя загрузка UTC | Состояние |
 |---|---|---:|---|---|
-| SV ТВ 1 | [tv1.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv1.m3u) | 546 | 2026-12-07T23:13:11+00:00 | Без изменений |
-| SV ТВ 2 | [tv2.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv2.m3u) | 522 | 2026-12-07T23:13:12+00:00 | Без изменений |
-| SV ТВ 3 | [tv3.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv3.m3u) | 655 | 2026-12-07T23:13:12+00:00 | Без изменений |
-| SV ТВ 4 | [tv4.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv4.m3u) | 506 | 2026-12-07T23:13:12+00:00 | Без изменений |
+| SV ТВ 1 | [tv1.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv1.m3u) | 546 | 2026-12-08T08:32:17+00:00 | Без изменений |
+| SV ТВ 2 | [tv2.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv2.m3u) | 465 | 2026-12-08T08:32:17+00:00 | Обновлён |
+| SV ТВ 3 | [tv3.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv3.m3u) | 642 | 2026-12-08T08:32:17+00:00 | Обновлён |
+| SV ТВ 4 | [tv4.m3u](https://raw.githubusercontent.com/slawa99-prog/sv-iptv/main/managed/tv4.m3u) | 506 | 2026-12-08T08:32:17+00:00 | Без изменений |
 
 Количество — записи в файле автора, не количество подтверждённых рабочих или уникальных каналов. Проверяется загрузка и структура M3U; полный эфир каждого канала здесь не проверяется.
 
